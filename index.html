@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channel Radar</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; color: #1f2430; line-height: 1.6; }
+  h1 { font-size: 2rem; margin-bottom: 4px; }
+  .sub { color: #5b6273; margin-top: 0; }
+  h2 { font-size: 1.15rem; margin-top: 32px; }
+  a { color: #2457d6; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e3e6ec; color: #5b6273; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Channel Radar</h1>
+<p class="sub">A private desktop tool for tracking YouTube channel performance.</p>
+
+<p>Channel Radar is a Windows desktop application used internally by a small team to follow the
+performance of YouTube channels they manage and of public competitor channels. It runs entirely on
+the user's own computer.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Shows public statistics (subscribers, views, video counts) for channels added by the user, using the YouTube Data API.</li>
+  <li>For channels whose owner signs in with Google and grants access, shows daily view reports from the YouTube Analytics API, split into long videos, Shorts and live streams.</li>
+  <li>Groups channels by team member and produces daily and monthly view summaries.</li>
+</ul>
+
+<h2>Access requested</h2>
+<p>When a channel owner chooses to connect a channel, the app requests read-only access:</p>
+<ul>
+  <li><code>youtube.readonly</code>: to identify the connected channel.</li>
+  <li><code>yt-analytics.readonly</code>: to read the channel's view reports.</li>
+</ul>
+<p>The app cannot upload, edit, delete or publish anything on YouTube.</p>
+
+<p>See the <a href="privacy.html">Privacy Policy</a> for how data is handled.</p>
+
+<footer>Channel Radar · <a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>
